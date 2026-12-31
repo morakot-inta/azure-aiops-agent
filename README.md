@@ -122,3 +122,7 @@ If destroy reports that the resource group still contains resources, delete the
 - **Log content goes to the model.** Check for personal or sensitive data before connecting a real workspace.
 - **One workspace, no per-user access control.** Every caller sees what the function's identity can read.
 - **The instructions describe the demo schema.** Update `agent/instructions.md` and `hosted/AGENTS.md` for other workspaces.
+
+## License
+
+[MIT](LICENSE)
