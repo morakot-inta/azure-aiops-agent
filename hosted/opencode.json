@@ -1,0 +1,35 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "autoupdate": false,
+  "share": "manual",
+  "provider": {
+    "foundry": {
+      "npm": "@ai-sdk/openai",
+      "name": "Microsoft Foundry",
+      "options": {
+        "baseURL": "{env:AZURE_OPENAI_BASE_URL}",
+        "apiKey": "{env:FOUNDRY_TOKEN}"
+      },
+      "models": {
+        "gpt-4.1": { "name": "gpt-4.1" }
+      }
+    }
+  },
+  "mcp": {
+    "azure-logs": {
+      "type": "remote",
+      "url": "{env:MCP_URL}",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "x-functions-key": "{env:MCP_KEY}"
+      }
+    }
+  },
+  "permission": {
+    "bash": "allow",
+    "edit": "allow",
+    "webfetch": "allow"
+  },
+  "instructions": ["/app/AGENTS.md"]
+}

@@ -1,0 +1,7 @@
+tenant_id            = "00000000-0000-0000-0000-000000000000"
+subscription_id      = "00000000-0000-0000-0000-000000000000"
+resource_group_name  = "<state-resource-group>"
+storage_account_name = "<state-storage-account>"
+container_name       = "tfstate"
+key                  = "azure-aiops-agent/hosted/terraform.tfstate"
+use_azuread_auth     = true

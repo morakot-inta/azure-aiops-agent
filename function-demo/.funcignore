@@ -1,0 +1,8 @@
+.git/
+.github/
+.vscode/
+local.settings.json
+local.settings.json.example
+src/
+tsconfig.json
+*.ts

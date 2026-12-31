@@ -1,0 +1,33 @@
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.secrets.tfvars
+
+# function
+function/node_modules/
+function/dist/
+function/local.settings.json
+function-demo/node_modules/
+function-demo/dist/
+function-demo/local.settings.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# misc
+.DS_Store
+
+# real environment config: copy from *.example
+terraform*/envs/*.tfvars
+terraform*/envs/*.backend.hcl

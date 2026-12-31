@@ -1,0 +1,21 @@
+{
+  "name": "aiops-mcp-logs",
+  "version": "1.0.0",
+  "description": "MCP server exposing read-only Azure Monitor log queries to the Foundry log-agent",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.13.0",
+    "@azure/identity": "^4.13.1",
+    "@azure/monitor-query": "^1.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.x",
+    "typescript": "^5.0.0"
+  }
+}

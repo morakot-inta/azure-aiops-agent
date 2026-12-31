@@ -1,0 +1,19 @@
+{
+  "name": "aiops-demo-seeder",
+  "version": "1.0.0",
+  "description": "Solution-neutral demo log seeder: emits synthetic workload telemetry into the shared demo Log Analytics workspace",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.x",
+    "typescript": "^5.0.0"
+  }
+}

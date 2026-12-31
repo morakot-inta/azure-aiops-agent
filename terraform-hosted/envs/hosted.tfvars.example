@@ -1,0 +1,29 @@
+tenant_id       = "00000000-0000-0000-0000-000000000000"
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+company      = "acme"
+project_name = "aiops"
+environment  = "hosted"
+location     = "southeastasia"
+region_code  = "sea"
+
+# Same model + SKU + capacity as the PoC deployment — the comparison must differ only in runtime.
+model_name     = "gpt-4.1"
+model_version  = "2025-04-14"
+model_sku_name = "GlobalStandard"
+model_capacity = 50 # same ceiling as the PoC (fair comparison); OpenCode prompts need headroom over 10k TPM
+
+# Built-in roles were renamed (verified 2026-12-12): Azure AI User -> Foundry User,
+# Azure AI Project Manager -> Foundry Project Manager. Override here if the rename rolls back.
+foundry_project_role         = "Foundry User"
+foundry_project_manager_role = "Foundry Project Manager"
+
+# Shared tool endpoint from the prompt-agent PoC (same MCP server, same demo logs):
+poc_resource_group_name = "rg-acme-aiops-poc-sea"
+poc_function_app_name   = "func-acme-aiops-poc-sea"
+
+tags = {
+  owner       = "acme"
+  application = "azure-aiops-agent"
+  stage       = "hosted-comparison"
+}
